@@ -1,1 +1,1 @@
-For any queries or information, open a ticket on the issue tracker. I'll be glad to answer and help you out! For feedback, Send me a tweet at www.twitter.com/Dak_Sriv!
+For any queries or information, open a ticket on the [issue tracker](https://github.com/dakshsrivastava/HomeAutomation/issues). I'll be glad to answer and help you out! For feedback, Send me a [Tweet](www.twitter.com/Dak_Sriv)!
