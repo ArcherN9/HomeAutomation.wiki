@@ -2,7 +2,7 @@
 
 ### Architecture Diagram
 
-![](https://github.com/dakshsrivastava/HomeAutomation/blob/master/NodeServices/images/Circuit_Diagram.png)
+![](https://github.com/dakshsrivastava/HomeAutomation/blob/master/Resources/Architecture.png)
 
 ### Tech Stack
 The tech stack is broadly divided into x components. 
