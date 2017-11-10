@@ -1,5 +1,5 @@
 1. [**Home**](https://github.com/dakshsrivastava/HomeAutomation/wiki)
-3. [**Architecture**]()
+3. [**Architecture**](https://github.com/dakshsrivastava/HomeAutomation/wiki/Architecture)
     * [Architecture Diagram]()
     * [Tech Stack]()
     * [Functionality]()
