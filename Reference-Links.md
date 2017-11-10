@@ -6,3 +6,4 @@ Over the course of making this project, I came across indispensable articles & t
 4. [Trouble shooting AT commands for ESP8266](https://arduino.stackexchange.com/questions/13226/esp8266-not-responding-to-the-at-commands)
 5. [How to power an Arduino using a 9v battery](http://www.instructables.com/id/Powering-Arduino-with-a-Battery/)
 6. [Wiring schematic for ESP8266 with Arduino Uno](https://arduino.stackexchange.com/questions/18575/send-at-commands-to-esp8266-from-arduino-uno-via-a-softwareserial-port)
+7. [Trouble shooting flashing errors](https://github.com/esp8266/Arduino/issues/3)
