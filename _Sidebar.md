@@ -1,4 +1,4 @@
-1. [**Home**]()
+1. [**Home**](https://github.com/dakshsrivastava/HomeAutomation/wiki)
 3. [**Architecture**]()
     * [Architecture Diagram]()
     * [Tech Stack]()
