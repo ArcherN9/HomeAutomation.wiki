@@ -7,3 +7,4 @@ Over the course of making this project, I came across indispensable articles & t
 5. [How to power an Arduino using a 9v battery](http://www.instructables.com/id/Powering-Arduino-with-a-Battery/)
 6. [Wiring schematic for ESP8266 with Arduino Uno](https://arduino.stackexchange.com/questions/18575/send-at-commands-to-esp8266-from-arduino-uno-via-a-softwareserial-port)
 7. [Trouble shooting flashing errors](https://github.com/esp8266/Arduino/issues/3)
+8. [A tutorial on how to control a light bulb from a relay & an Arduino](http://www.instructables.com/id/Controlling-AC-light-using-Arduino-with-relay-modu/)
