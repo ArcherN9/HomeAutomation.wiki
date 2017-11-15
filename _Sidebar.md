@@ -17,5 +17,5 @@
     * [Available Methods]()
 5. [**Working video**](https://raw.githubusercontent.com/dakshsrivastava/HomeAutomation/master/Resources/HomeAutomation%20-%20Demo.mp4)
 6. [**Contributing**]()
-7. [**Reference Links**]()
+7. [**Reference Links**](https://github.com/dakshsrivastava/HomeAutomation/wiki/Reference-Links)
 8. [**Credits**]()
