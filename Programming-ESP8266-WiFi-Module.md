@@ -18,3 +18,19 @@ This project uses a publicly available ESP8266 library :
 * **ESP8266HTTPClient** by **Markus Sattler**;
 
 To download them, head to `Sketch > Include Library > Manage Libraries` to see a horde of libraries available. Scroll or search to find the one mentioned above. That's it for the IDE setup - To continue now, you need to prepare the circuitry between your Arduino (in my case UNO) and ESP8266. There may be multiple ways to program the module - I programmed it via the Arduino. Using it as an intermediary to relay the program. 
+
+### CIRCUIT GOES HERE
+
+Now that the circuit is done, we can proceed with compiling the program and uploading it to the module. To do that, don't clone the project - download a latest release & open **HomeAutomation_ESP8266** in the Arduino IDE. 
+
+To get the program working, you need to modify the following variables : 
+```
+const char* ssid = "<SSID HERE>";
+const char* password = "WiFi PASSWORD HERE"; 
+const String serverUrl = "API SERVER URL";
+const String getStatusAPI = "/getStatus"; //Need not modify unless you plan on changing the API endpoints under Node Services package.
+```
+
+Verify & upload.
+
+To check if your module is receiving the responses, open the Serial Monitor and set baud rate to `115200`. You should see some data being pushed to the console now. If you do, you have successfully configured your ESP8266 module and you can move on to the next step!
