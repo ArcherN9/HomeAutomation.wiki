@@ -19,7 +19,18 @@ This project uses a publicly available ESP8266 library :
 
 To download them, head to `Sketch > Include Library > Manage Libraries` to see a horde of libraries available. Scroll or search to find the one mentioned above. That's it for the IDE setup - To continue now, you need to prepare the circuitry between your Arduino (in my case UNO) and ESP8266. There may be multiple ways to program the module - I programmed it via the Arduino. Using it as an intermediary to relay the program. 
 
-### CIRCUIT GOES HERE
+### Circuit to program the ESP
+The circuit is only for programming the module. Once the programming is completed, please refer to the [final circuit]() diagram. 
+
+<img src="https://github.com/dakshsrivastava/HomeAutomation/blob/master/Resources/ESP8266_Programming%20mode.png" alt="Arduino IDE">
+
+* Arduino 3.3v    -> ESP8266 VCC
+* Arduino 3.3v    -> ESP8266 CH_PD
+* Arduino GND     -> ESP8266 GND
+* Arduino GND     -> ESP8266 GPIO_0
+* Arduino Tx      -> ESP8266 Tx
+* Arduino Rx      -> ESP8266 Rx
+
 
 Now that the circuit is done, we can proceed with compiling the program and uploading it to the module. To do that, don't clone the project - download a latest release & open **HomeAutomation_ESP8266** in the Arduino IDE. 
 
