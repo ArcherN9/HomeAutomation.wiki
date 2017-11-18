@@ -1,6 +1,6 @@
 ### Programming
 
-Note : Apparently, Arduino IDE 1.8.5 or below have face problems while flashing the WiFi module on a Mac. You would repeatedly get below error message. After much troubleshooting, flashing the module from a Fedora machine worked for me. You could try from any linux machine though.
+Note : Apparently, Arduino IDE 1.8.5 or below face problems while flashing the WiFi module on a Mac. You would repeatedly get below error message. After much troubleshooting, flashing the module from a Fedora machine worked for me. You could try from any linux machine though.
 ```
 warning: espcomm cmd: didn't receive command response
 warning: espcomm_send_command(FLASH_DOWNLOAD_BEGIN) failed
