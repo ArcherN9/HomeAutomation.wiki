@@ -2,7 +2,6 @@
 3. [**Architecture**](https://github.com/dakshsrivastava/HomeAutomation/wiki/Architecture)
     * [Architecture Diagram](https://github.com/dakshsrivastava/HomeAutomation/wiki/Architecture)
     * [Tech Stack](https://github.com/dakshsrivastava/HomeAutomation/wiki/Architecture#tech-stack)
-    * [Data flow](https://github.com/dakshsrivastava/HomeAutomation/wiki/Architecture#data-flow)
 4. [**Importing and setup**]()
     * [Circuit Design]()
         * [Important pointers]()
