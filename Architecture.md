@@ -16,5 +16,3 @@ The tech stack is broadly divided into 4 components.
     * NodeJS running on Express framework
 4. Front End
     * Android
-
-### Functionality
