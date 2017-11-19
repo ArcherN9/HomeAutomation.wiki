@@ -1,4 +1,4 @@
-### Node Services
+### Preparing
 Micro services are what enable the Arduino setup to be controlled from an Android app independent of what network it is on. You can deploy these services either on your local machine to restrict access to your home network or on a cloud. Depending on what you choose to do, the deployment changes and so does the configuration.
 
 Download the latest release from the releases section - Don't clone the project. All services related items are in the `NodeServices` folder. Open `server.js` file & look for the below snippet : 
