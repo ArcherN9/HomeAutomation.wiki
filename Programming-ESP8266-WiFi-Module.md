@@ -24,12 +24,14 @@ The circuit is only for programming the module. Once the programming is complete
 
 <img src="https://github.com/dakshsrivastava/HomeAutomation/blob/master/Resources/ESP8266_Programming%20mode.png" alt="Arduino IDE">
 
-* Arduino 3.3v    -> ESP8266 VCC
-* Arduino 3.3v    -> ESP8266 CH_PD
-* Arduino GND     -> ESP8266 GND
-* Arduino GND     -> ESP8266 GPIO_0
-* Arduino Tx      -> ESP8266 Tx
-* Arduino Rx      -> ESP8266 Rx
+Arduino      |     ESP8266
+---          |         ---
+3.3v         |         VCC
+3.3v         |       CH_PD
+GND          |         GND
+GND          |      GPIO_0
+Tx           |          Tx
+Rx           |          Rx
 
 
 Now that the circuit is done, we can proceed with compiling the program and uploading it to the module. To do that, don't clone the project - download a latest release & open **HomeAutomation_ESP8266** in the Arduino IDE. 
