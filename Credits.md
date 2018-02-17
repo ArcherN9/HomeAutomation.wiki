@@ -6,6 +6,8 @@ Open source Libraries used in the project :
 * [Retrofit](http://square.github.io/retrofit/)
 * [ObjectBox](http://objectbox.io/)
 
+* Icons made by [Creaticca Creative Agency](https://www.flaticon.com/authors/creaticca-creative-agency)
+
 #### ESP8266
 * [HTTP Client](https://github.com/esp8266/Arduino/tree/master/libraries/ESP8266HTTPClient)
 
